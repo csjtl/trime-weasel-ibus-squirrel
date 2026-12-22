@@ -7996,8 +7996,8 @@ sort: by_weight
 别栏	bié lán	12
 别浪	bié làng	126
 别老	bié lǎo	1152
-憋了	biē le	1278
-别了	bié le	615
+别了	bié le	1278
+憋了	biē le	615
 瘪了	biě le	348
 别理	bié lǐ	1470
 别离	bié lí	263
@@ -9407,9 +9407,9 @@ sort: by_weight
 不逞	bù chěng	71
 不吃	bù chī	11618
 不迟	bù chí	1004
-不齿	bù chǐ	901
-不啻	bú chì	477
-不耻	bù chǐ	461
+不耻	bù chǐ	901
+不齿	bù chǐ	477
+不啻	bú chì	461
 不持	bù chí	368
 补充	bǔ chōng	158046
 不充	bù chōng	439
@@ -79106,7 +79106,7 @@ sort: by_weight
 林间	lín jiān	776
 临建	lín jiàn	737
 临检	lín jiǎn	698
-临键	lín jiàn	201
+邻键	lín jiàn	201
 临槛	lín jiàn	12
 临江	lín jiāng	386
 淋酱	lín jiàng	58
@@ -106183,6 +106183,7 @@ sort: by_weight
 却未	què wèi	464
 确为	què wéi	371
 缺纬	quē wěi	103
+缺我	quē wǒ	100
 确无	què wú	857
 却无	què wú	771
 缺席	quē xí	2992
@@ -115798,7 +115799,7 @@ sort: by_weight
 石刀	shí dāo	16
 试刀	shì dāo	12
 湿到	shī dào	9
-是的	shì de	2727
+是的	shì de	82727
 时的	shí de	2181
 使得	shǐ de	1744
 似的	shì de	1395
@@ -259825,7 +259826,6 @@ sort: by_weight
 大科普	dà kē pǔ	572
 大课室	dà kè shì	243
 打瞌睡	dǎ kē shuì	1259
-打磕睡	dǎ kē shuì	387
 达科他	dá kē tā	1066
 达科塔	dá kē tǎ	562
 大课堂	dà kè táng	806
@@ -278580,6 +278580,8 @@ sort: by_weight
 刀和剑	dāo hé jiàn	450
 到河口	dào hé kǒu	441
 到河里	dào hé lǐ	819
+倒河里	dào hé lǐ	226
+倒合理	dào hé lǐ	165
 到河南	dào hé nán	958
 稻荷山	dào hé shān	205
 稻荷神	dào hé shén	53
@@ -287686,7 +287688,6 @@ sort: by_weight
 店楼下	diàn lóu xià	724
 电路吧	diàn lù ba	234
 电路板	diàn lù bǎn	1771
-电路版	diàn lù bǎn	374
 电炉厂	diàn lú chǎng	117
 电炉钢	diàn lú gāng	297
 电路门	diàn lù mén	180
@@ -323185,6 +323186,7 @@ sort: by_weight
 该汇率	gāi huì lǜ	378
 改回去	gǎi huí qù	317
 该回去	gāi huí qù	285
+盖回去	gài huí qù	52
 该回头	gāi huí tóu	477
 该彗星	gāi huì xīng	472
 该会议	gāi huì yì	756
@@ -339953,6 +339955,7 @@ sort: by_weight
 古板的	gǔ bǎn de	301
 古板块	gǔ bǎn kuài	261
 古堡灰	gǔ bǎo huī	202
+鼓包了	gǔ bāo le	93
 雇保姆	gù bǎo mǔ	57
 古堡式	gǔ bǎo shì	410
 古贝春	gǔ bèi chūn	38
@@ -457076,6 +457079,7 @@ sort: by_weight
 莲花城	lián huā chéng	239
 莲花池	lián huā chí	78
 莲花岛	lián huā dǎo	536
+炼化到	liàn huà dào	120
 莲花灯	lián huā dēng	598
 莲花店	lián huā diàn	405
 莲花洞	lián huā dòng	25
@@ -549895,6 +549899,7 @@ sort: by_weight
 全学段	quán xué duàn	31
 劝学记	quàn xué jì	45
 全学科	quán xué kē	500
+全学联	quán xué lián	43
 全学年	quán xué nián	396
 劝学篇	quàn xué piān	19
 全学期	quán xué qī	3
@@ -575755,6 +575760,7 @@ sort: by_weight
 胜算吧	shèng suàn ba	256
 胜算大	shèng suàn dà	572
 胜算了	shèng suàn le	400
+省算力	shěng suàn lì	80
 胜算率	shèng suàn lǜ	392
 生孙子	shēng sūn zi	576
 绳索把	shéng suǒ bǎ	51
@@ -689321,7 +689327,7 @@ sort: by_weight
 像成龙	xiàng chéng lóng	508
 向城路	xiàng chéng lù	302
 想成名	xiǎng chéng míng	482
-香橙派	xiāng chéng pài	20
+香橙派	xiāng chéng pài	59
 香橙皮	xiāng chéng pí	61
 向城市	xiàng chéng shì	896
 像城市	xiàng chéng shì	341
@@ -729333,6 +729339,8 @@ sort: by_weight
 一会去	yí huì qù	94
 一回去	yì huí qù	85
 议会区	yì huì qū	76
+移回去	yí huí qù	70
+一会取	yí huì qǔ	32
 一会热	yí huì rè	47
 一回神	yì huí shén	472
 一回生	yì huí shēng	47
@@ -736257,6 +736265,7 @@ sort: by_weight
 一整锅	yì zhěng guō	459
 已整合	yǐ zhěng hé	572
 一整合	yì zhěng hé	437
+一整盒	yì zhěng hé	117
 议政会	yì zhèng huì	364
 一整季	yì zhěng jì	526
 已征集	yǐ zhēng jí	346
@@ -745809,6 +745818,8 @@ sort: by_weight
 又能够	yòu néng gòu	1020
 有能力	yǒu néng lì	22445
 有能耐	yǒu néng nài	838
+又能为	yòu néng wèi	71
+有能为	yǒu néng wéi	43
 有能用	yǒu néng yòng	652
 又能用	yòu néng yòng	509
 又能咋	yòu néng zǎ	472
@@ -770441,7 +770452,8 @@ sort: by_weight
 这群狗	zhè qún gǒu	513
 这群里	zhè qún lǐ	356
 这群人	zhè qún rén	6142
-这让她	zhè ràng tā	414
+这让他	zhè ràng tā	414
+这让她	zhè ràng tā	203
 这让我	zhè ràng wǒ	1408
 这人啊	zhè rén a	598
 这人吧	zhè rén ba	572
@@ -836858,7 +836870,7 @@ sort: by_weight
 布莱德福	bù lái dé fú	230
 布莱德湖	bù lái dé hú	459
 布莱德利	bù lái dé lì	104
-不来的嘛	bù lái de ma	50
+不来的吗	bù lái de ma	50
 布莱德索	bù lái dé suǒ	188
 布莱德肖	bù lái dé xiāo	194
 布莱顿号	bù lái dùn hào	130
@@ -1012947,6 +1012959,8 @@ sort: by_weight
 犟不过他	jiàng bú guò tā	59
 讲不好的	jiǎng bù hǎo de	333
 讲不讲啊	jiǎng bù jiǎng a	45
+降不降价	jiàng bú jiàng jià	35
+讲不讲价	jiǎng bù jiǎng jià	24
 讲不讲理	jiǎng bù jiǎng lǐ	441
 江布拉克	jiāng bù lā kè	414
 缰不离手	jiāng bù lí shǒu	45
@@ -1072927,6 +1072941,8 @@ sort: by_weight
 留个存档	liú gè cún dàng	50
 六个大字	liù gè dà zì	536
 留个地址	liú gè dì zhǐ	382
+留个底子	liú gè dǐ zi	75
+六个弟子	liù gè dì zǐ	32
 留个电话	liú gè diàn huà	85
 六个多月	liù gè duō yuè	657
 六个方面	liù gè fāng miàn	837
@@ -1172343,7 +1172359,6 @@ sort: by_weight
 上网成瘾	shàng wǎng chéng yǐn	464
 伤亡殆尽	shāng wáng dài jìn	414
 上网导航	shàng wǎng dǎo háng	13
-上网的多	shàng wǎng de duō	202
 上网电价	shàng wǎng diàn jià	914
 上网电量	shàng wǎng diàn liàng	612
 上网服务	shàng wǎng fú wù	810
@@ -1217839,6 +1217854,7 @@ sort: by_weight
 算法实体	suàn fǎ shí tǐ	202
 算法实现	suàn fǎ shí xiàn	675
 算法实验	suàn fǎ shí yàn	274
+算法统综	suàn fǎ tǒng zōng	10
 算法小结	suàn fǎ xiǎo jié	45
 算法已知	suàn fǎ yǐ zhī	130
 算法优化	suàn fǎ yōu huà	408
@@ -1315346,7 +1315362,8 @@ sort: by_weight
 耀辉项链	yào huī xiàng liàn	144
 腰回旋肌	yāo huí xuán jī	45
 妖魂白骨	yāo hún bái gǔ	130
-要货的多	yào huò de duō	4
+要货的多	yào huò de duō	45
+要火得多	yào huǒ de duō	16
 要火腿肠	yào huǒ tuǐ cháng	202
 遥寄哀思	yáo jì āi sī	256
 药剂拌种	yào jì bàn zhǒng	238
@@ -1320933,7 +1320950,8 @@ sort: by_weight
 一触即跳	yí chù jí tiào	234
 溢出检查	yì chū jiǎn chá	117
 一处景点	yí chù jǐng diǎn	562
-溢出来吧	yì chū lái ba	117
+移出来吧	yí chū lái ba	117
+溢出来吧	yì chū lái ba	20
 溢出来了	yì chū lái le	52
 易初莲花	yì chū lián huā	22
 一厨两卫	yì chú liǎng wèi	432
@@ -1390560,6 +1390578,7 @@ sort: by_weight
 制图软件	zhì tú ruǎn jiàn	603
 直吐舌头	zhí tǔ shé tóu	378
 智图统计	zhì tú tǒng jì	45
+雉兔同笼	zhì tù tóng lóng	2
 制图仪器	zhì tú yí qì	130
 制图资料	zhì tú zī liào	162
 制图综合	zhì tú zōng hé	220
@@ -1447835,7 +1447854,6 @@ sort: by_weight
 华庄天主堂	huá zhuāng tiān zhǔ táng	10
 花子与安妮	huā zi yǔ ān nī	10
 花踪文学奖	huā zōng wén xué jiǎng	10
-花醉三千客	huā zuì sān qiān kè	10
 化作绕指柔	huà zuò rào zhǐ róu	10
 化作相思泪	huà zuò xiāng sī lèi	10
 化作樱花树	huà zuò yīng huā shù	10
@@ -1472220,6 +1472238,7 @@ sort: by_weight
 全新世纪年	quán xīn shì jì nián	10
 全形可分廖	quán xíng kě fēn liào	10
 全须生晒参	quán xū shēng shài shēn	10
+全学联运动	quán xué lián yùn dòng	10
 泉阳林业局	quán yáng lín yè jú	10
 全要素增值	quán yào sù zēng zhí	10
 劝也没劝过	quàn yě méi quàn guò	10
@@ -1508265,7 +1508284,6 @@ sort: by_weight
 周休二日制	zhōu xiū èr rì zhì	10
 周休三日制	zhōu xiū sān rì zhì	10
 周宣灵王庙	zhōu xuān líng wáng miào	10
-周迅和陈坤	zhōu xùn hé chén kūn	10
 昼夜勤作息	zhòu yè qín zuò xī	10
 舟夜书所见	zhōu yè shū suǒ jiàn	10
 周易参同契	zhōu yì cān tóng qì	10
@@ -1569109,6 +1569127,7 @@ sort: by_weight
 满目山河空念远	mǎn mù shān hé kōng niàn yuǎn	10
 曼齐刻尔特战役	màn qí kè ěr tè zhàn yì	10
 满身雪白走将来	mǎn shēn xuě bái zǒu jiāng lái	10
+满堂花醉三千客	mǎn táng huā zuì sān qiān kè	10
 曼秀雷登薄荷膏	màn xiù léi dēng bò he gāo	10
 满袖杨花听杜鹃	mǎn xiù yáng huā tīng dù juān	10
 满眼风光北固楼	mǎn yǎn fēng guāng běi gù lóu	10
